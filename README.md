@@ -15,3 +15,6 @@ for the Software Engineering course.
 
 This project uses Git and GitHub to manage
 changes and track project progress.
+## Individual Contributions
+
+- Fedi: Practicing Git branching and collaboration.
